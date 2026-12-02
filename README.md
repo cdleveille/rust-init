@@ -8,7 +8,7 @@ A minimal template for starting a new Rust project. It builds a small program th
 - **A C linker**: `gcc` or `clang`. On Arch/CachyOS, install `base-devel`. On Debian/Ubuntu, install `build-essential`.
 - **VS Code extensions** (optional): [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) for completions and inline errors, and [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) for debugging.
 
-`rust-toolchain.toml` pins the stable channel and installs `rustfmt`, `clippy` and `rust-analyzer` automatically the first time you run a cargo command in this folder.
+`rust-toolchain.toml` pins the stable channel and installs `rustfmt` and `clippy` automatically the first time you run a cargo command in this folder.
 
 ## Quick start
 
